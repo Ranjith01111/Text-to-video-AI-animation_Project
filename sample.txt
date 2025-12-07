@@ -1,0 +1,5 @@
+Binary Search is an efficient algorithm for finding an item from a sorted list of items. 
+It works by repeatedly dividing in half the portion of the list that could contain the item, until you've narrowed the possible locations to just one.
+For example, if you are looking for the number 5 in a sorted list [1, 3, 5, 7, 9], you first check the middle element.
+The middle element is 5. You found it!
+If you were looking for 3, you would see that 3 is less than 5, so you would search the left half [1, 3].

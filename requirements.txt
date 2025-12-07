@@ -1,0 +1,8 @@
+manim
+edge-tts
+pypdf
+langchain
+openai
+moviepy
+gradio
+python-dotenv
